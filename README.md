@@ -125,3 +125,7 @@ Repository settings: `main` is protected (required check **Test & Vet**, no forc
 | `update` or `feature`         | Minor — `v1.2.3` → `v1.3.0` |
 | `majeur`                      | Major — `v1.2.3` → `v2.0.0` |
 | anything else                 | No tag created      |
+
+## License
+
+Released under the [MIT License](LICENSE) — free to use, modify and distribute.

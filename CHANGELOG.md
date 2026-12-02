@@ -3,6 +3,17 @@
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions [SemVer](https://semver.org/lang/fr/).
 Les changements de comportement figurent sous **Action requise**.
 
+## [v1.5.0] — 2026-12-02
+
+### Action requise
+- Passer à Go ≥ 1.27.4 (la directive `go` de `go.mod` passe de 1.27.3 à 1.27.4).
+
+### Changé
+- Dépendances indirectes mises à jour (`golang.org/x/{crypto,net,sys,text,arch}`, `go-playground/validator` v10.30.6, `quic-go` v0.66.0, `gin-contrib/sse` v1.2.1, etc.). Dépendances directes (`gin` v1.12.0, `testify`) déjà à jour.
+
+### Ajouté
+- Licence MIT (fichier `LICENSE`, © 2026 Alexandre Létocart) : la bibliothèque est libre d'utilisation, de modification et de redistribution. Aucune action requise.
+
 ## [v1.4.1] — 2026-11-01
 
 Code identique à la v1.4.0, qui est rétractée (`retract`) parce qu'elle a été publiée avec un fichier interne.
